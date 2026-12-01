@@ -7,7 +7,11 @@ Puedes descargar el archivo `.ova` listo para importar en VirtualBox desde la we
 
 * 🌐 **Página Web / GitHub Pages**: [https://balejosg.github.io/archlinux-vm/](https://balejosg.github.io/archlinux-vm/)
 * 📖 **Caso de Estudio (Cómo se hizo con IA)**: [https://balejosg.github.io/archlinux-vm/como-se-hizo.html](https://balejosg.github.io/archlinux-vm/como-se-hizo.html)
-* 📦 **Descarga directa (.ova, ~1.7 GB)**: [ArchLinux.ova (v1.3.0)](https://github.com/balejosg/archlinux-vm/releases/download/v1.3.0/ArchLinux.ova)
+* 📦 **Descarga directa (v1.4.0, ~2.2 GB en 2 partes)**:
+  * [ArchLinux.ova.part00 (1.2 GB)](https://github.com/balejosg/archlinux-vm/releases/download/v1.4.0/ArchLinux.ova.part00)
+  * [ArchLinux.ova.part01 (1.1 GB)](https://github.com/balejosg/archlinux-vm/releases/download/v1.4.0/ArchLinux.ova.part01)
+  * **Unir en Linux/macOS:** `cat ArchLinux.ova.part* > ArchLinux.ova`
+  * **Unir en Windows (CMD):** `copy /b ArchLinux.ova.part00 + ArchLinux.ova.part01 ArchLinux.ova`
 
 ---
 
