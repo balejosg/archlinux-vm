@@ -1,6 +1,6 @@
-# Arch Linux VM para VirtualBox (Edición Especial DAM 1 - Tutor IA)
+# Arch Linux VM para VirtualBox (Edición Agentes IA + Python)
 
-Máquina virtual oficial de Arch Linux configurada específicamente para el módulo de **Programación de 1º de DAM (Desarrollo de Aplicaciones Multiplataforma)**. Diseñada para trabajar de forma sincronizada con **IntelliJ IDEA** en el equipo anfitrión y actuar como un **tutor pedagógico de IA** que guía el aprendizaje sin resolver las tareas por el alumno.
+Máquina virtual oficial de Arch Linux configurada para desarrollo con **Python**, administración de sistemas, contenedores y trabajo con **agentes de IA** (`agy`, `opencode` y `herdr`). Diseñada para trabajar de forma sincronizada con tu editor en el equipo anfitrión mediante la carpeta compartida `~/trabajo`.
 
 ## 🚀 Descarga
 Puedes descargar el archivo `.ova` listo para importar en VirtualBox desde la web oficial o directamente desde GitHub Releases:
@@ -18,34 +18,29 @@ Puedes descargar el archivo `.ova` listo para importar en VirtualBox desde la we
 | **Usuario** | `alumno` |
 | **Contraseña** | `alumno` |
 | **Permisos** | Administrador completo (`sudo`) |
-| **Java Toolchain** | **OpenJDK 21 LTS** (`java`, `javac`) y **Apache Maven 3.9** |
-| **Herramientas de Análisis** | `ripgrep` (`rg`), `fd`, `tree` |
+| **Python Toolchain** | **Python 3** (`python`, `pip`, `psutil`, `requests`, `rich`) |
+| **Agentes IA y AUR** | `agy` (Antigravity CLI), `opencode`, `herdr` y `paru` |
+| **Contenedores** | `docker` y `docker compose` (usuario en grupo `docker`) |
+| **Herramientas de Análisis** | `ripgrep` (`rg`), `fd`, `tree`, `htop`, `glances`, `jq` |
 | **Carpeta compartida Host** | Preconfigurada en `/home/alumno/trabajo` |
 | **Localización** | España (`es_ES.UTF-8`, zona horaria `Europe/Madrid`) |
-| **Teclado** | Español (`KEYMAP=es`, distribución X11 `es`) |
+| **Teclado** | Español (`KEYMAP=es`) |
 | **SSH** | Habilitado (`sshd`) en puerto anfitrión `2222` |
 | **Guest Additions** | `virtualbox-guest-utils` activo |
 
 ---
 
-## 🎓 Entorno Pedagógico DAM 1
+## 🐍 Entorno de Desarrollo y Agentes IA
 
-### 1. Rol de "Tutor Socrático" Preconfigurado
-Los agentes (`agy` y `opencode`) vienen preconfigurados con directrices docentes obligatorias (`AGENTS.md`):
-* **No hacen la tarea por el alumno:** Proporcionan pistas progresivas y preguntas guía para estimular el razonamiento algorítmico.
-* **Explicación didáctica de excepciones:** Desglosan errores comunes de Java (`NullPointerException`, `IndexOutOfBoundsException`, fallos de compilación) explicando el "por qué" y cómo evitarlos.
-* **Estándares de Código DAM:** Exigen buenas prácticas de POO (atributos privados, `getters`/`setters`, convenciones Java, Javadoc).
-* **Adaptación al temario:** Priorizan algoritmos tradicionales antes que abstracciones complejas.
+### 1. Agentes Preconfigurados
+Los agentes (`agy`, `opencode` y `herdr`) vienen preinstalados y configurados con directrices técnicas en `AGENTS.md` para ayudar en el desarrollo con **Python**, scripts de Bash, Docker y administración de sistemas.
 
 ### 2. Estructura de Contexto en `~/trabajo`
 ```text
 ~/trabajo/
-├── proyectos/             <-- Proyectos desarrollados con IntelliJ IDEA en el host
-├── examenes-anteriores/   <-- Enunciados y exámenes de cursos previos para dar contexto al agente
-├── apuntes/               <-- Guías y teoría en PDF o Markdown
-├── CRITERIOS_EVALUACION.md<-- Criterios y rúbricas docentes leídos por el agente
-├── AGENTS.md              <-- Reglas del rol pedagógico del agente
-└── LEEME.txt              <-- Resumen de uso rápido para el alumno
+├── proyectos/             <-- Proyectos desarrollados desde tu editor en el host
+├── AGENTS.md              <-- Directrices del asistente de IA
+└── LEEME.txt              <-- Resumen de uso rápido
 ```
 
 ---
@@ -53,7 +48,7 @@ Los agentes (`agy` y `opencode`) vienen preconfigurados con directrices docentes
 ## 📁 Cómo vincular tu carpeta local de trabajo
 
 1. En VirtualBox: **Dispositivos ➡️ Carpetas compartidas ➡️ Preferencias...**
-2. Añade (+) tu carpeta local (donde guardas tus proyectos de IntelliJ).
+2. Añade (+) tu carpeta local (donde guardas tus proyectos).
 3. Nombre de la carpeta: **`trabajo`**
 4. Marca: **Automontar** y **Hacer permanente**.
 5. Al arrancar la VM se montará sola en `~/trabajo` (o escribe `montar-trabajo` en la terminal).

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Arch Linux VM (Edición Especial DAM 1 - Tutor IA) - VirtualBox</title>
+  <title>Arch Linux VM (Edición Agentes IA + Python) - VirtualBox</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +24,7 @@
         </div>
         <div>
           <h1 class="font-bold text-lg leading-tight text-white">Arch Linux VM</h1>
-          <p class="text-xs text-cyan-400 font-medium">VirtualBox Appliance (.ova) • Edición DAM 1</p>
+          <p class="text-xs text-cyan-400 font-medium">VirtualBox Appliance (.ova) • Python &amp; Agentes IA</p>
         </div>
       </a>
       <div class="flex items-center gap-2 md:gap-3">
@@ -45,13 +45,13 @@
     <div class="text-center space-y-4">
       <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-950/60 border border-cyan-800/60 text-cyan-300 text-xs font-medium">
         <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
-        Versión 1.3.0 • Java 21 LTS + Maven • Tutor Socrático DAM 1
+        Versión 1.3.0 • Python 3 + Docker + paru • Agentes IA
       </div>
       <h2 class="text-4xl md:text-5xl font-extrabold tracking-tight text-white">
-        Máquina Virtual <span class="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">Arch Linux DAM 1</span>
+        Máquina Virtual <span class="bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">Arch Linux + Agentes IA</span>
       </h2>
       <p class="text-slate-400 text-base md:text-lg max-w-2xl mx-auto">
-        Diseñada para la asignatura de <strong>Programación</strong>. Conéctala a tu <strong>IntelliJ IDEA</strong> mediante la carpeta compartida y aprovecha los agentes de IA (<strong class="text-white">Antigravity CLI</strong>, <strong class="text-white">OpenCode</strong> y <strong class="text-white">Herdr</strong>) configurados en modo <em>Tutor Socrático</em> para guiarte sin darte la solución directa.
+        Diseñada para desarrollo con <strong>Python</strong>, administración de sistemas y contenedores. Conéctala a tu editor en el equipo anfitrión mediante la carpeta compartida y aprovecha los agentes de IA (<strong class="text-white">Antigravity CLI</strong>, <strong class="text-white">OpenCode</strong> y <strong class="text-white">Herdr</strong>) junto con <strong class="text-white">paru</strong> preinstalado.
       </p>
 
       <!-- Download Button -->
@@ -81,34 +81,34 @@
         <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
         </svg>
-        🎓 Novedades para Programación (DAM 1)
+        🐍 Entorno de Desarrollo Python &amp; Agentes IA
       </h3>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm mt-6">
         <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-2">
           <h4 class="font-bold text-indigo-300 flex items-center gap-1.5">
-            <span>🧠</span> Rol Tutor Socrático
+            <span>🤖</span> Agentes IA + paru
           </h4>
           <p class="text-xs text-slate-400">
-            Los agentes <strong>no resuelven el ejercicio por ti</strong>. Te dan pistas paso a paso, te explican por qué ocurren las excepciones de Java y te ayudan a pensar la lógica.
+            Incluye <code>agy</code> (Antigravity CLI), <code>opencode</code> y <code>herdr</code> listos para usar, con directrices en <code>AGENTS.md</code> y <code>paru</code> para instalar paquetes de AUR.
           </p>
         </div>
 
         <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-2">
           <h4 class="font-bold text-indigo-300 flex items-center gap-1.5">
-            <span>☕</span> Java 21 LTS + Maven
+            <span>🐍</span> Python 3 + Docker
           </h4>
           <p class="text-xs text-slate-400">
-            Compilación y ejecución nativa en la VM con <code>javac</code>, <code>java</code> y <code>mvn</code> para que los agentes prueben tu código en segundo plano.
+            Entorno nativo con <code>python</code>, <code>pip</code> (<code>psutil</code>, <code>requests</code>, <code>rich</code>), <code>docker</code> y <code>docker compose</code> para desarrollar y probar proyectos.
           </p>
         </div>
 
         <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 space-y-2">
           <h4 class="font-bold text-indigo-300 flex items-center gap-1.5">
-            <span>📚</span> Espacio de Exámenes
+            <span>📁</span> Espacio de Trabajo
           </h4>
           <p class="text-xs text-slate-400">
-            Carpetas organizadas en <code>~/trabajo</code> para volcar exámenes de años pasados y apuntes, con un archivo de <code>CRITERIOS_EVALUACION.md</code> predefinido.
+            Carpeta compartida en <code>~/trabajo</code> con <code>proyectos/</code>, <code>AGENTS.md</code> y <code>LEEME.txt</code> sincronizada con tu editor en el host.
           </p>
         </div>
       </div>
@@ -157,7 +157,7 @@
 
         <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-4">
           <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Carpeta Sincronizada</span>
-          <p class="text-sm font-semibold text-cyan-300 mt-0.5">~/trabajo (conducida a IntelliJ en host)</p>
+          <p class="text-sm font-semibold text-cyan-300 mt-0.5">~/trabajo (sincronizada con el host)</p>
         </div>
       </div>
     </div>
@@ -168,10 +168,10 @@
         <svg class="w-5 h-5 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"/>
         </svg>
-        📁 Conexión con IntelliJ IDEA (<code class="text-cyan-300">~/trabajo</code>)
+        📁 Carpeta Compartida con el Host (<code class="text-cyan-300">~/trabajo</code>)
       </h3>
       <p class="text-sm text-slate-300 mb-6">
-        Desarrolla con IntelliJ en tu ordenador real y vincula la carpeta para que los agentes en la VM tengan acceso directo:
+        Desarrolla con tu editor favorito en tu ordenador real y vincula la carpeta para que los agentes en la VM tengan acceso directo:
       </p>
 
       <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-5 space-y-3 text-sm text-slate-300">
@@ -179,7 +179,7 @@
           <li>En VirtualBox: <strong>Dispositivos ➡️ Carpetas compartidas ➡️ Preferencias de carpetas compartidas...</strong></li>
           <li>Añadir carpeta (+):
             <ul class="list-disc list-inside ml-5 mt-1 space-y-1 text-slate-400">
-              <li><strong>Ruta:</strong> Tu carpeta de proyectos de IntelliJ en el PC.</li>
+              <li><strong>Ruta:</strong> Tu carpeta de proyectos en el PC anfitrión.</li>
               <li><strong>Nombre:</strong> <strong class="text-cyan-300">trabajo</strong></li>
               <li>Marca: <strong>Automontar</strong> y <strong>Hacer permanente</strong>.</li>
             </ul>
@@ -239,7 +239,7 @@
 
     <!-- Footer -->
     <footer class="mt-12 text-center text-xs text-slate-500 py-6 border-t border-slate-800">
-      <p>Material docente para 1º DAM (Desarrollo de Aplicaciones Multiplataforma) • Programación Java & Agentes IA.</p>
+      <p>Arch Linux VM para VirtualBox • Desarrollo Python, Sistemas &amp; Agentes IA.</p>
     </footer>
   </main>
 
