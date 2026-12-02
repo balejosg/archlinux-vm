@@ -7,7 +7,7 @@ Puedes descargar el archivo `.ova` listo para importar en VirtualBox desde la we
 
 * 🌐 **Página Web / GitHub Pages**: [https://balejosg.github.io/archlinux-vm/](https://balejosg.github.io/archlinux-vm/)
 * 📖 **Caso de Estudio (Cómo se hizo con IA)**: [https://balejosg.github.io/archlinux-vm/como-se-hizo.html](https://balejosg.github.io/archlinux-vm/como-se-hizo.html)
-* 📦 **Descarga directa (.ova, ~1.3 GB)**: [ArchLinux.ova (v1.4.0)](https://github.com/balejosg/archlinux-vm/releases/download/v1.4.0/ArchLinux.ova)
+* 📦 **Descarga directa (.ova, ~1.3 GB)**: [ArchLinux.ova (v1.5.0)](https://github.com/balejosg/archlinux-vm/releases/download/v1.5.0/ArchLinux.ova)
 
 ---
 
@@ -26,6 +26,7 @@ Puedes descargar el archivo `.ova` listo para importar en VirtualBox desde la we
 | **Localización** | España (`es_ES.UTF-8`, zona horaria `Europe/Madrid`) |
 | **Teclado** | Español (`KEYMAP=es`) |
 | **SSH** | Habilitado (`sshd`) en puerto anfitrión `2222` |
+| **Terminal Web (`ttyd`)** | `http://127.0.0.1:7681` (para copiar/pegar URL y código de `agy` desde Firefox) |
 | **Guest Additions** | `virtualbox-guest-utils` activo |
 
 ---
