@@ -8,6 +8,7 @@ Puedes descargar el archivo `.ova` listo para importar en VirtualBox desde la we
 * 🌐 **Página Web / GitHub Pages**: [https://balejosg.github.io/archlinux-vm/](https://balejosg.github.io/archlinux-vm/)
 * 📖 **Caso de Estudio (Cómo se hizo con IA)**: [https://balejosg.github.io/archlinux-vm/como-se-hizo.html](https://balejosg.github.io/archlinux-vm/como-se-hizo.html)
 * 📦 **Descarga directa (.ova, ~1.3 GB)**: [ArchLinux.ova (v1.6.0)](https://github.com/balejosg/archlinux-vm/releases/download/v1.6.0/ArchLinux.ova)
+* ☕ **Edición DAM1 (.ova)**: [ArchLinux-DAM1.ova (v1.6.0)](https://github.com/balejosg/archlinux-vm/releases/download/v1.6.0/ArchLinux-DAM1.ova) — la misma imagen con JDK 21 y Maven, con los plugins básicos de Maven ya descargados
 
 ---
 
