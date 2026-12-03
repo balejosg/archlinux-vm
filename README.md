@@ -26,7 +26,7 @@ Puedes descargar el archivo `.ova` listo para importar en VirtualBox desde la we
 | **Localización** | España (`es_ES.UTF-8`, zona horaria `Europe/Madrid`) |
 | **Teclado** | Español (`KEYMAP=es`) |
 | **SSH** | Habilitado (`sshd`) en puerto anfitrión `2222` |
-| **Terminal Web (`ttyd`)** | `http://127.0.0.1:7681` (para copiar/pegar URL y código de `agy` desde Firefox) |
+| **Terminal Web (`ttyd`)** | `http://localtest.me:7681` o `http://127.0.0.1:7681` (para copiar/pegar URL y código de `agy` desde Firefox) |
 | **Servidor web (`nginx`)** | `http://localtest.me:8080` o `http://127.0.0.1:8080` (puerto 80 de la VM; ficheros en `/srv/http`) |
 | **Guest Additions** | `virtualbox-guest-utils` activo |
 
